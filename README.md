@@ -4,7 +4,7 @@
 
 SpartanShield AI organizes warning signs from synthetic campus emails and drafts plain-language advice for review. It uses Gemini through an API and keeps the final judgment with a person. It does not connect to university email or ticket systems, authenticate senders, or automatically approve messages.
 
-[Prototype notebook](SpartanShield_AI.ipynb) · [Five-slide presentation](Presentation.pdf) · [Editable presentation](Presentation.pptx) · [Speaking script](Speaking_Script.md)
+[Prototype notebook](SpartanShield_AI.ipynb) · [Five-slide PowerPoint](Presentation.pptx)
 
 ## Problem
 
